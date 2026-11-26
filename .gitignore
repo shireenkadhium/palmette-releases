@@ -1,2 +1,4 @@
 dmgs/*.dmg
 dmgs/*.delta
+dmgs-mac/*.dmg
+dmgs-mac/*.delta

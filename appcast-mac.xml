@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Palmette</title>
+        <item>
+            <title>0.6.0</title>
+            <pubDate>Wed, 25 Nov 2026 18:28:35 -0800</pubDate>
+            <sparkle:version>256</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/shireenkadhium/palmette-releases/releases/download/mac-v0.6.0/Palmette-0.6.0.dmg" length="2256362" type="application/octet-stream" sparkle:edSignature="IM2BZQJcSAu+JfTf3qO8Vq53pCsf4/juOBhrOBVM1Gv5vcw1+uJm4FmHM1x7Z7Trxqt6RWaQLlVAlx4l60QsAQ=="/>
+        </item>
+    </channel>
+</rss>
