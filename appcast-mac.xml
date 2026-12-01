@@ -3,6 +3,17 @@
     <channel>
         <title>Palmette</title>
         <item>
+            <title>0.6.1</title>
+            <pubDate>Mon, 30 Nov 2026 20:02:11 -0800</pubDate>
+            <sparkle:version>268</sparkle:version>
+            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/shireenkadhium/palmette-releases/releases/download/mac-v0.6.1/Palmette-0.6.1.dmg" length="2268842" type="application/octet-stream" sparkle:edSignature="PfPg/nLaX/toNffRpZWKImPSvWTsba5OvSuJfLkzXRlr56xO7DHhuubQyHoJC/jX38YcjKR5N9pnEAPhip05Dw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/shireenkadhium/palmette-releases/releases/download/mac-v0.6.1/Palmette268-256.delta" sparkle:deltaFrom="256" length="153958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sDvxNsh/giwiCdK7pHEd93GOd3iLuPJmY1bpvZNWnqgx2LtgkFjF4HM3yDG9j8Yq9yAiYP5WZTeVLgX68kSACw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Wed, 25 Nov 2026 18:28:35 -0800</pubDate>
             <sparkle:version>256</sparkle:version>
